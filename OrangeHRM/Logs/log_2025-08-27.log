@@ -1,0 +1,6 @@
+2025-08-27 21:47:05,000 - Helper.py:[113] - [INFO] - The Selected Dropdown Value Is : B+
+2025-08-27 21:47:06,088 - Helper.py:[129] - [INFO] - Selected custom dropdown value: O+
+2025-08-27 21:47:06,102 - Helper.py:[158] - [INFO] - Assertion passed: Dropdown value is 'O+'
+2025-08-27 21:47:06,694 - Helper.py:[40] - [INFO] - Entered the value "Test Data" into field: (//input[@class='oxd-input oxd-input--active'])[7]
+2025-08-27 21:47:06,740 - Helper.py:[53] - [INFO] - Clicked On Locator //button//i[@class='oxd-icon bi-plus oxd-button-icon']
+2025-08-27 21:47:06,865 - Helper.py:[53] - [INFO] - Clicked On Locator //div[@class='oxd-file-div oxd-file-div--active']//i
